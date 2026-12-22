@@ -737,7 +737,7 @@ footer { margin-top: 56px; padding-top: 24px; border-top: 1px solid var(--line);
     </section>
   </main>
 
-  <footer><span>Nithish Sasikumar · Ariyalur, Tamil Nadu</span><span>Built with Claude</span></footer>
+  <footer><span>Nithish Sasikumar · Ariyalur, Tamil Nadu</span><span>Built with LOVE </span></footer>
 </div>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
@@ -1206,7 +1206,6 @@ footer { margin-top: 56px; padding-top: 24px; border-top: 1px solid var(--line);
     var INTRO = "Hi, I'm Nithish's AI avatar. I build full stack web apps with .NET and React at Khylora. Ask me about WorkHive OS, my skills, or the roles I'm looking for.";
     introBtn.addEventListener('click', function () { addMsg('bot', INTRO); say(INTRO); });
 
-    /* voice input: platform dictation inside Claude, browser speech recognition elsewhere */
     var dict = null, rec = null, finalText = '', SR = window.SpeechRecognition || window.webkitSpeechRecognition;
     function setMic(on) { micBtn.classList.toggle('live', on); micBtn.setAttribute('aria-label', on ? 'Stop listening' : 'Speak your question'); if (on) setStatus('Listening…'); else if (!talking) setStatus('Online'); }
     function showMic() { micBtn.hidden = !(dict || SR); }
